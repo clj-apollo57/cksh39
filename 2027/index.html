@@ -12,15 +12,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root {
-  --primary-navy: #b82543;
-  --accent-teal: #e13b5c;
-  --warm-gold: #f5b942;
-  --soft-sand: #f8f9fa;
-  --coral-red: #a8201a;
-  --hotel-bg: #fdecef;
-  --hotel-border: #f6c7d0;
-  --hotel-text: #5c1322;
-  --our-cell-bg: #fff5f7;
+  /* 馬來西亞國旗莫蘭迪色：霧藍、磚紅、暖金 */
+  --primary-navy: #394b63;
+  --accent-teal: #b35c63;
+  --warm-gold: #d6b46c;
+  --soft-sand: #f4f3f0;
+  --coral-red: #91474e;
+  --hotel-bg: #eceff4;
+  --hotel-border: #d5dce6;
+  --hotel-text: #2e3c4f;
+  --our-cell-bg: #f7f1f2;
 }
 
 html {
@@ -30,21 +31,22 @@ html {
 
 body {
   font-family: 'Noto Sans TC', sans-serif;
-  background-color: #f4f6f8;
-  color: #2c3e50;
+  background-color: #f3f2ef;
+  color: #3a414a;
   scroll-behavior: smooth;
 }
 
 /* Navbar */
 .navbar {
-  background-color: rgba(184, 37, 67, 0.98) !important;
+  background-color: rgba(57, 75, 99, 0.96) !important;
   backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--warm-gold);
 }
 .navbar .navbar-brand,
 .navbar .nav-link,
 .day-header,
 .day-header .opacity-75 {
-  color: #ffffff !important;
+  color: #f8f7f4 !important;
   opacity: 1 !important;
   font-weight: 700;
 }
@@ -53,8 +55,8 @@ body {
 .hero-section {
   position: relative;
   overflow: hidden;
-  background: #1f1b24;
-  color: #ffffff;
+  background: #2b323d;
+  color: #f8f7f4;
   padding: 3.4rem 0 3.6rem;
   border-bottom: 5px solid var(--warm-gold);
 }
@@ -77,7 +79,7 @@ body {
 .hero-section::before {
   left: 0;
   background-image:
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.34) 100%),
+    linear-gradient(to bottom, rgba(57, 75, 99, 0.28) 0%, rgba(57, 75, 99, 0.5) 100%),
     url('cover_kl.jpg');
   -webkit-mask-image: linear-gradient(to right, #000 58%, transparent 100%);
   mask-image: linear-gradient(to right, #000 58%, transparent 100%);
@@ -85,28 +87,28 @@ body {
 .hero-section::after {
   right: 0;
   background-image:
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.34) 100%),
+    linear-gradient(to bottom, rgba(43, 50, 61, 0.18) 0%, rgba(43, 50, 61, 0.4) 100%),
     url('cover.jpg');
   -webkit-mask-image: linear-gradient(to left, #000 58%, transparent 100%);
   mask-image: linear-gradient(to left, #000 58%, transparent 100%);
 }
 .hero-section h1,
 .hero-section .lead {
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+  text-shadow: 0 2px 10px rgba(20, 24, 31, 0.55);
 }
 .hero-section .lead {
   display: block;
   background: none !important;
   padding: 0 !important;
   backdrop-filter: none !important;
-  color: #ffffff !important;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.72), 0 0 3px rgba(0, 0, 0, 0.65);
+  color: #f8f7f4 !important;
+  text-shadow: 0 2px 8px rgba(20, 24, 31, 0.72), 0 0 3px rgba(20, 24, 31, 0.65);
 }
 .badge-gold,
 .hero-section .badge-gold {
-  background-color: #ed7d31 !important;
-  color: #ffffff !important;
-  font-weight: 700;
+  background-color: var(--warm-gold) !important;
+  color: #2b323d !important;
+  font-weight: 800;
 }
 .hero-section .btn,
 .hero-section .btn * {
@@ -116,14 +118,14 @@ body {
   letter-spacing: 0.02em;
 }
 .hero-section .btn:nth-of-type(3) {
-  background-color: #4a252c !important;
-  border-color: #4a252c !important;
-  color: #ffffff !important;
+  background-color: var(--primary-navy) !important;
+  border-color: #e6e3dc !important;
+  color: #f8f7f4 !important;
 }
 .hero-section .btn:nth-of-type(4) {
-  background-color: #c75f58 !important;
-  border-color: #c75f58 !important;
-  color: #ffffff !important;
+  background-color: var(--accent-teal) !important;
+  border-color: var(--accent-teal) !important;
+  color: #f8f7f4 !important;
 }
 
 /* Section Titles & Headings */
@@ -153,7 +155,7 @@ body {
   color: var(--primary-navy) !important;
 }
 #hotels h6 span {
-  color: #6c757d !important;
+  color: #7c8591 !important;
   font-weight: 400;
 }
 
@@ -163,23 +165,23 @@ body {
   border-radius: 14px;
   overflow: hidden;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 15px rgba(57, 75, 99, 0.08);
   height: 100%;
   display: flex;
   flex-direction: column;
 }
 .day-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 12px 25px rgba(57, 75, 99, 0.14);
 }
 .day-header {
   background: linear-gradient(90deg, var(--primary-navy), var(--accent-teal));
-  color: white;
+  color: #f8f7f4;
   padding: 1rem 1.25rem;
 }
 .day-badge {
   background-color: var(--warm-gold);
-  color: #143642;
+  color: #2b323d;
   font-weight: 800;
   padding: 0.25rem 0.65rem;
   border-radius: 6px;
@@ -211,8 +213,8 @@ body {
   font-weight: bold;
 }
 .ref-box {
-  background-color: #f8fafc;
-  border: 1px dashed #cbd5e1;
+  background-color: #f6f7f9;
+  border: 1px dashed #c8cfd8;
   border-radius: 8px;
   padding: 0.6rem 0.8rem;
   font-size: 0.82rem;
@@ -240,7 +242,7 @@ body {
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: 132px 74px;
   gap: 3px;
-  background: #fff;
+  background: #f8f7f4;
 }
 .day-mosaic .m-item {
   position: relative;
@@ -262,8 +264,8 @@ body {
 .day-mosaic .more-mask {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.52);
-  color: #fff;
+  background: rgba(43, 50, 61, 0.58);
+  color: #f8f7f4;
   font-size: 1.15rem;
   font-weight: 700;
   display: flex;
@@ -274,7 +276,7 @@ body {
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: rgba(0, 0, 0, 0.88);
+  background: rgba(25, 29, 36, 0.9);
   display: none;
   align-items: center;
   justify-content: center;
@@ -288,13 +290,13 @@ body {
   width: min(82vw, 900px);
   height: min(72vh, 560px);
   object-fit: cover;
-  background: #141414;
+  background: #1b1e24;
   border-radius: 10px;
 }
 #kl-lightbox button {
   border: 0;
-  background: rgba(255, 255, 255, 0.2);
-  color: #fff;
+  background: rgba(248, 247, 244, 0.22);
+  color: #f8f7f4;
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -312,21 +314,21 @@ body {
   left: 16px;
   right: 16px;
   text-align: center;
-  color: #fff;
+  color: #f8f7f4;
   font-size: 1.05rem;
   font-weight: 700;
 }
 #kl-lightbox .lb-count {
   position: fixed;
   bottom: 16px;
-  color: #cbd5e1;
+  color: #c8cfd8;
   font-size: 0.9rem;
 }
 
 /* Comparison Table & Cards */
 .comp-table th {
   background-color: var(--primary-navy);
-  color: white;
+  color: #f8f7f4;
   font-weight: 700;
   vertical-align: middle;
 }
@@ -342,7 +344,7 @@ body {
   font-weight: 500;
 }
 .pro-card {
-  border-left: 5px solid var(--accent-teal);
+  border-left: 5px solid var(--primary-navy);
   border-radius: 10px;
 }
 .con-card {
@@ -350,13 +352,14 @@ body {
   border-radius: 10px;
 }
 .form-check-input:checked {
-  background-color: var(--accent-teal);
-  border-color: var(--accent-teal);
+  background-color: var(--primary-navy);
+  border-color: var(--primary-navy);
 }
 
 footer {
   background-color: var(--primary-navy);
-  color: #cbd5e1;
+  color: #dde2e8;
+  border-top: 4px solid var(--accent-teal);
 }
 
 /* Print */
@@ -412,7 +415,7 @@ footer {
   }
   .navbar-nav .nav-link {
     padding: 5px 12px !important;
-    background-color: rgba(255, 255, 255, 0.18);
+    background-color: rgba(248, 247, 244, 0.16);
     border-radius: 999px;
     font-size: 0.88rem;
     white-space: nowrap;
@@ -511,10 +514,33 @@ footer {
     width: calc(100vw - 96px);
     height: 58vh;
     object-fit: contain;
-    background: #141414;
+    background: #1b1e24;
     border-radius: 10px;
   }
 }
+
+@media (max-width: 767.98px) {
+  .navbar .navbar-brand {
+    font-size: 0.96rem !important;
+    max-width: 100%;
+    white-space: normal !important;
+  }
+  .hero-section .badge-gold {
+    font-size: 0.82rem !important;
+    max-width: 100%;
+    white-space: normal !important;
+  }
+  .hero-section h1 {
+    font-size: 1.78rem !important;
+    font-weight: 700 !important;
+    line-height: 1.28 !important;
+  }
+  .hero-section .lead {
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+  }
+}
+  
 </style>
 </head>
 <body>
